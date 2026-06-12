@@ -1,0 +1,14 @@
+# Logs
+*.log
+npm-debug.log*
+
+node_modules
+dist
+*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
